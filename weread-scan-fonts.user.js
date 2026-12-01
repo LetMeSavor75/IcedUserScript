@@ -3,7 +3,7 @@
 // @namespace    https://weread.qq.com/
 // @version      1.16
 // @description  正文截图 + 可呼出的字体设置
-// @author       Grok
+// @author       LetMeSavor75
 // @match        https://weread.qq.com/web/reader/*
 // @run-at       document-start
 // @require      https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js

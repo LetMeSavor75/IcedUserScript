@@ -1,12 +1,12 @@
-# Tampermonkey 脚本集
+# IcedUserScript
 
-本仓库存放个人用的 Tampermonkey / 油猴用户脚本。
+IcedUserScript 是个人使用的 Tampermonkey / 油猴用户脚本集。
 
 ## 脚本列表
 
 | 脚本 | 版本 | 说明 |
 |------|------|------|
-| [cjk-mono.user.js](./cjk-mono.user.js) | 3.10.11 | 全站汉字/假名与等宽代码字体替换 |
+| [cjk-mono.user.js](./cjk-mono.user.js) | 3.10.12 | 全站汉字/假名与等宽代码字体替换 |
 | [weread-scan-fonts.user.js](./weread-scan-fonts.user.js) | 1.16 | 微信读书正文截图 + 中英字体分离 + 版面锁 + 自动保存 + 代码块保护 + 按序导出 |
 
 ---
@@ -107,6 +107,7 @@
 
 | 版本 | 变更 |
 |------|------|
+| 3.10.12 | 迁入 SavorBox：链接指向 `LetMeSavor75/IcedUserScript` 的 `main` 分支；作者署名与许可证整理 |
 | 3.10.11 | `Ku Mincho` 缺字自动接 `Huiwen-mincho AI Supplement v1` 补字；`Ku Mincho BIG5GB` 未安装时回退补字字体；新增补字字体选项与 `local()` 别名；CSS 变量守卫保留补字族 |
 | 3.10.10 | 阅读站正文兜底改为 inline 前置，移除 `font-family: "CJKPatch", inherit` 无效声明；更新链接指向 `IcedUserScript` 仓库 |
 | 3.10.9 | 面板 CJK 候选新增 `Ku Mincho BIG5GB`（本机补字字体，非回退逻辑变更） |
@@ -245,4 +246,4 @@
 
 ## 许可证
 
-个人脚本，按需自用；字体版权归各字体作者所有。
+代码以 MIT 许可证发布，见 [LICENSE](./LICENSE)；字体版权归各字体作者所有。
